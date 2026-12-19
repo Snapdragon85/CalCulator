@@ -1,81 +1,72 @@
+#include <stdio.h>
+
 int main() {
+    int operation;
     float a;
     float b;
-    float c;
-    int choice;
-
-    clearScreen();
-    printf("What is the 'a' value?:");
-    scanf("%f", &a);
-
-    printf("What is the 'b' value?:");
-    scanf("%f", &b);
-
-    printf("What operation? 1) Add, 2) Sub, 3) Div, 4) Mult :");
-    scanf("%d", &choice);
-
-    if (choice == 1) {
-        printf("Adding \n");
-        c = a + b;
-        sleep(1);
-        printf("The answer is %f\n", c);
-        sleep(1);
-        printf("Do Another Calculation? (1/0)");
-        scanf("%d", &choice);
-        if (choice == 1) {
+    float answer;
+    int again;
+    printf("CALCULATOR IN C\n");
+    printf("WHAT OPERATION (ADD 1)(SUB 2)(DIV 3)(MULT 4)?");
+    scanf("%d", &operation);
+    if (operation == 1) {
+        printf("ADDING\n");
+        printf("WHAT IS THE A VALUE?");
+        scanf("%f", &a);
+        printf("WHAT IS THE B VALUE?");
+        scanf("%f", &b);
+        answer = a + b;
+        printf("ANSWER IS: %f", answer);
+        printf("\nDO ANOTHER CALCULATION? (YES 1)(NO 0)?");
+        scanf("%d", &again);
+        if (again == 1) {
+            again = 0;
             main();
-        }
-        else {
-            printf("Good Night!");
-            return 0;
         }
     }
-    if (choice == 2) {
-        printf("Subtracting\n");
-        c = a - b;
-        sleep(1);
-        printf("The answer is %f\n", c);
-        sleep(1);
-        printf("Do Another Calculation? (1/0)");
-        scanf("%d", &choice);
-        if (choice == 1) {
+    if (operation == 2) {
+        printf("SUBTRACTING\n");
+        printf("WHAT IS THE A VALUE?");
+        scanf("%f", &a);
+        printf("WHAT IS THE B VALUE?");
+        scanf("%f", &b);
+        answer = a - b;
+        printf("ANSWER IS: %f", answer);
+        printf("\nDO ANOTHER CALCULATION? (YES 1)(NO 0)?");
+        scanf("%d", &again);
+        if (again == 1) {
+            again = 0;
             main();
-        }
-        else {
-            printf("Good Night!");
-            return 0;
         }
     }
-    if (choice == 3) {
-        printf("Dividing\n");
-        c = a / b;
-        sleep(1);
-        printf("The answer is %f\n", c);
-        sleep(1);
-        printf("Do Another Calculation? (1/0)");
-        scanf("%d", &choice);
-        if (choice == 1) {
+    if (operation == 3) {
+        printf("DIVIDING\n");
+        printf("WHAT IS THE A VALUE?");
+        scanf("%f", &a);
+        printf("WHAT IS THE B VALUE?");
+        scanf("%f", &b);
+        answer = a / b;
+        printf("ANSWER IS: %f", answer);
+        printf("\nDO ANOTHER CALCULATION? (YES 1)(NO 0)?");
+        scanf("%d", &again);
+        if (again == 1) {
+            again = 0;
             main();
-        }
-        else {
-            printf("Good Night!");
-            return 0;
         }
     }
-    if (choice == 4) {
-        printf("Multiplying\n");
-        c = a * b;
-        sleep(1);
-        printf("The answer is %f\n", c);
-        sleep(1);
-        printf("Do Another Calculation? (1/0)");
-        scanf("%d", &choice);
-        if (choice == 1) {
+    if (operation == 4) {
+        printf("MULTIPLYING\n");
+        printf("WHAT IS THE A VALUE?");
+        scanf("%f", &a);
+        printf("WHAT IS THE B VALUE?");
+        scanf("%f", &b);
+        answer = a * b;
+        printf("ANSWER IS: %f", answer);
+        printf("\nDO ANOTHER CALCULATION? (YES 1)(NO 0)?");
+        scanf("%d", &again);
+        if (again == 1) {
+            again = 0;
             main();
-        }
-        else {
-            printf("Good Night!");
-            return 0;
         }
     }
 }
